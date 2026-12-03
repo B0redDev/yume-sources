@@ -8,5 +8,72 @@
     "sourceCodeLanguage": 1,
     "itemType": 0,
     "isManga": true
+  },
+  {
+    "id": 410085129,
+    "name": "MangaWorld",
+    "baseUrl": "https://www.mangaworld.me",
+    "lang": "it",
+    "version": "1.0.1",
+    "iconUrl": "https://www.mangaworld.me/public/assets/images/MangaWorldSquareLogo.png",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/B0redDev/yume-sources/main/sources/mangaworld.js",
+    "sourceCodeLanguage": 1,
+    "itemType": 0,
+    "isManga": true,
+    "dateFormat": "dd MMMM yyyy",
+    "dateFormatLocale": "it_IT"
+  },
+  {
+    "id": 127887438,
+    "name": "MangaDex",
+    "baseUrl": "https://mangadex.org",
+    "apiUrl": "https://api.mangadex.org",
+    "lang": "it",
+    "version": "1.0.1",
+    "iconUrl": "https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/icon/all.mangadex.png",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/B0redDev/yume-sources/main/sources/mangadex.js",
+    "sourceCodeLanguage": 1,
+    "itemType": 0,
+    "isManga": true
+  },
+  {
+    "id": 810342358,
+    "name": "MangaDex",
+    "baseUrl": "https://mangadex.org",
+    "apiUrl": "https://api.mangadex.org",
+    "lang": "en",
+    "version": "1.0.1",
+    "iconUrl": "https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/icon/all.mangadex.png",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/B0redDev/yume-sources/main/sources/mangadex.js",
+    "sourceCodeLanguage": 1,
+    "itemType": 0,
+    "isManga": true
+  },
+  {
+    "name": "Mangago",
+    "baseUrl": "https://www.mangago.me",
+    "lang": "en",
+    "version": "1.0.1",
+    "iconUrl": "https://www.mangago.me/ywz.ico",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/B0redDev/yume-sources/main/sources/mangago.js",
+    "sourceCodeLanguage": 1,
+    "isNsfw": true,
+    "itemType": 0,
+    "isManga": true,
+    "dateFormat": "MMM d, yyyy",
+    "dateFormatLocale": "en_US"
+  },
+  {
+    "id": 796167348,
+    "name": "Manganato",
+    "baseUrl": "https://www.saiyanmanga.com",
+    "lang": "en",
+    "version": "1.0.0",
+    "iconUrl": "https://www.saiyanmanga.com/images/saiyan/favicon.ico",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/B0redDev/yume-sources/main/sources/manganato.js",
+    "sourceCodeLanguage": 1,
+    "itemType": 0,
+    "isManga": true,
+    "hasCloudflare": true
   }
 ]
