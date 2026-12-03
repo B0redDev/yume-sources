@@ -1,0 +1,23 @@
+README.md
+  s_1834763f2b4f19::t_78f62595015881 1-21
+index.json
+  s_1834763f2b4f19::t_78f62595015881 1-12
+sources/mangafox.js
+  s_1834763f2b4f19::t_a617c7dfdb4ba6 1-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3a6c83b87687848bf6a08a91ab8fb3a11949bf65",
+  "prompts": {},
+  "sessions": {
+    "s_1834763f2b4f19": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22d56-dd33-7743-b3f0-e1d1e5b96924",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Matteo Serafini <matteo.serafini@netaddiction.it>"
+    }
+  }
+}
