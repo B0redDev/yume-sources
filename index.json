@@ -1,0 +1,12 @@
+[
+  {
+    "name": "MangaFox",
+    "baseUrl": "https://fanfox.net",
+    "lang": "en",
+    "version": "1.0.0",
+    "sourceCodeUrl": "https://raw.githubusercontent.com/B0redDev/yume-sources/main/sources/mangafox.js",
+    "sourceCodeLanguage": 1,
+    "itemType": 0,
+    "isManga": true
+  }
+]
